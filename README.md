@@ -18,19 +18,19 @@ https://vimeo.com/872461151/7d28ea41e9?share=copy
 La navigation permet de voir les pages existantes. Pour la plupart des pages, le code HTML a déjà été ajouté en mode static. Le précédent développeur à commencer à structurer certaines fonctions et ajouté de nombeaux @todo dans le code qu'il faudra terminer.
 
 ## Les tâches restantes
-* Front : Terminer la connexion (login.php + lib/user.php)
-* Front : Terminer la création d'un compte utilisateur (inscription.php + lib/user.php).
-* Front : Terminer l'affichage d'un article front (actualite.php + lib/article.php).
-* Front : Terminer l'affichage de la liste des articles (actualites.php + lib/article.php).
-* Front : Terminer l'affichage des trois derniers articles sur la page d'accueil (index.php + lib/article.php).
-* Admin : Terminer l'affichage de la liste des articles avec pagination (admin/articles.php + lib/article.php).
-* Admin : Terminer l'ajout/modification d'un article (lib/article.php).
-* Admin : Terminer la suppression d'un article (lib/article.php).
+1. Front : Terminer la connexion (login.php + lib/user.php)
+2. Front : Terminer la création d'un compte utilisateur (inscription.php + lib/user.php).
+3. Front : Terminer l'affichage d'un article front (actualite.php + lib/article.php).
+4. Front : Terminer l'affichage de la liste des articles (actualites.php + lib/article.php).
+5. Front : Terminer l'affichage des trois derniers articles sur la page d'accueil (index.php + lib/article.php).
+6. Admin : Terminer l'affichage de la liste des articles avec pagination (admin/articles.php + lib/article.php).
+7. Admin : Terminer l'ajout/modification d'un article (lib/article.php).
+8. Admin : Terminer la suppression d'un article (lib/article.php).
 
 ## Bonus
-* Gérer une pagination côté front sur la page front actualites.php
-* Ajouter la possibilté de filtrer la page actualites.php par catégorie (filtre côté php et non pas js)
-* Gérer la page contact.php, nécessite d'installer sendmail selon l'environnement :
+1. Gérer une pagination côté front sur la page front actualites.php
+2. Ajouter la possibilté de filtrer la page actualites.php par catégorie (filtre côté php et non pas js)
+3. Gérer la page contact.php, nécessite d'installer sendmail selon l'environnement :
     * https://www.coderanks.com/articles/send-email-from-localhost-php
     * Gérer un mot de passe d'application
-* Ajouter la possibilité pour un utilisateur connecté de pouvoir ajouter un commentaire sur un article (nécessite l'ajout d'une table)
+4. Ajouter la possibilité pour un utilisateur connecté de pouvoir ajouter un commentaire sur un article (nécessite l'ajout d'une table)
